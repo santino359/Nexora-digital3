@@ -1,27 +1,57 @@
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
 
-  // Actualizar año automáticamente
-  const anio = document.getElementById("anio");
+  // Año automático
+  const year = document.getElementById("anio");
 
-  if (anio) {
-    anio.textContent = new Date().getFullYear();
+  if (year) {
+    year.textContent = new Date().getFullYear();
   }
 
-  // Botón de WhatsApp
-  const whatsapp = document.getElementById("whatsapp");
+  // Menú móvil
+  const menuToggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("nav");
 
-  if (whatsapp) {
-    whatsapp.addEventListener("click", function () {
-      console.log("Contacto por WhatsApp: Nexora Digital");
+  if (menuToggle && nav) {
+    menuToggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+
+      const expanded = nav.classList.contains("active");
+
+      menuToggle.setAttribute("aria-expanded", expanded);
+      menuToggle.textContent = expanded ? "✕" : "☰";
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
     });
   }
 
-  // Animación de entrada de las tarjetas
-  const tarjetas = document.querySelectorAll(".tarjeta");
+  // Animación de aparición al desplazarse
+  const elements = document.querySelectorAll(
+    ".service-card, .benefit, .about-box, .contact-card"
+  );
 
-  tarjetas.forEach(function (tarjeta, index) {
-    tarjeta.style.animation = `aparecer 0.6s ease ${index * 0.15}s both`;
-  });
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
 
+    elements.forEach(element => {
+      element.classList.add("reveal");
+      observer.observe(element);
+    });
+  }
+
+  console.log("Nexora Digital cargado correctamente.");
 });
+
