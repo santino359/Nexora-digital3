@@ -1,227 +1,380 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Nexora Digital | Soluciones Digitales</title>
+  <title>Nexora Digital | Tecnología, Diseño e Innovación</title>
 
-  <meta name="description" content="Nexora Digital. Soluciones digitales, atención personalizada y contacto directo por WhatsApp y correo electrónico.">
+  <meta name="description" content="Nexora Digital: diseño web, soluciones digitales, automatización y estrategias tecnológicas para impulsar empresas y emprendedores.">
 
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#080d20">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #080d20;
-      color: white;
-      line-height: 1.6;
-    }
-
-    header {
-      padding: 25px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #243052;
-    }
-
-    .logo {
-      font-size: 25px;
-      font-weight: bold;
-      color: #38bdf8;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 110px 20px;
-      background: linear-gradient(135deg, #080d20, #142b54);
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 65px);
-      margin-bottom: 20px;
-    }
-
-    .hero h1 span {
-      color: #38bdf8;
-    }
-
-    .hero p {
-      color: #cbd5e1;
-      font-size: 19px;
-      max-width: 650px;
-      margin: auto;
-    }
-
-    .boton {
-      display: inline-block;
-      padding: 14px 25px;
-      margin: 25px 8px 0;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: .3s;
-    }
-
-    .principal {
-      background: #0284c7;
-      color: white;
-    }
-
-    .secundario {
-      border: 1px solid #38bdf8;
-      color: #38bdf8;
-    }
-
-    .boton:hover {
-      transform: translateY(-3px);
-      opacity: .85;
-    }
-
-    .servicios {
-      padding: 75px 8%;
-      text-align: center;
-    }
-
-    .servicios h2,
-    .contacto h2 {
-      font-size: 32px;
-      margin-bottom: 35px;
-      color: #38bdf8;
-    }
-
-    .tarjetas {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-    }
-
-    .tarjeta {
-      background: #131d38;
-      padding: 30px;
-      border-radius: 12px;
-      border: 1px solid #26385c;
-    }
-
-    .tarjeta h3 {
-      margin-bottom: 12px;
-      color: #38bdf8;
-    }
-
-    .contacto {
-      padding: 75px 20px;
-      text-align: center;
-      background: #101a34;
-    }
-
-    .contacto p {
-      margin: 12px;
-      color: #dbeafe;
-      overflow-wrap: anywhere;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #94a3b8;
-      border-top: 1px solid #243052;
-    }
-
-    a {
-      overflow-wrap: anywhere;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-<header>
-  <div class="logo">NEXORA DIGITAL</div>
+<header class="header">
+  <a href="#inicio" class="logo">
+    NEXORA<span>DIGITAL</span>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#beneficios">Ventajas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <a class="header-btn"
+     href="https://wa.me/526145124186"
+     target="_blank"
+     rel="noopener">
+    Cotizar proyecto
+  </a>
+
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Abrir menú" aria-expanded="false">
+    ☰
+  </button>
 </header>
 
-<section class="hero">
-  <h1>Impulsamos tu futuro <span>digital</span></h1>
+<main>
 
-  <p>
-    Bienvenido a Nexora Digital.
-    Estamos aquí para ayudarte con soluciones
-    digitales y atención personalizada.
-  </p>
+<section class="hero" id="inicio">
+  <div class="hero-content">
 
-  <a class="boton principal"
-     href="https://wa.me/526145124186"
-     target="_blank">
-     Contactar por WhatsApp
-  </a>
+    <span class="tag">TECNOLOGÍA • CREATIVIDAD • INNOVACIÓN</span>
 
-  <a class="boton secundario"
-     href="mailto:m.santinoalvarado@gmail.com">
-     Enviar correo
-  </a>
+    <h1>
+      Transformamos ideas en
+      <span>soluciones digitales.</span>
+    </h1>
+
+    <p>
+      En Nexora Digital ayudamos a negocios, empresas y
+      emprendedores a fortalecer su presencia en internet,
+      mejorar sus procesos y aprovechar las oportunidades
+      de la tecnología.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#servicios" class="btn primary">
+        Explorar servicios →
+      </a>
+
+      <a href="#contacto" class="btn secondary">
+        Hablar con nosotros
+      </a>
+    </div>
+
+    <div class="hero-info">
+      <div>
+        <strong>Creatividad</strong>
+        <small>Ideas que destacan</small>
+      </div>
+
+      <div>
+        <strong>Tecnología</strong>
+        <small>Soluciones modernas</small>
+      </div>
+
+      <div>
+        <strong>Resultados</strong>
+        <small>Enfoque en tu negocio</small>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hero-visual">
+    <div class="tech-card">
+      <div class="card-top">
+        <span>✦ NEXORA DIGITAL</span>
+        <span class="online">● ONLINE</span>
+      </div>
+
+      <div class="orb">N</div>
+
+      <h3>El futuro de tu negocio comienza aquí.</h3>
+
+      <p>
+        Innovación digital para nuevas oportunidades.
+      </p>
+
+      <div class="progress">
+        <span></span>
+      </div>
+
+      <small>TECNOLOGÍA E INNOVACIÓN</small>
+    </div>
+  </div>
 </section>
 
-<section class="servicios">
-  <h2>Nuestros servicios</h2>
+<section class="about section" id="nosotros">
+  <div class="section-heading">
+    <span class="tag">CONÓCENOS</span>
+    <h2>¿Quiénes somos?</h2>
+    <p>Más que tecnología, creamos oportunidades.</p>
+  </div>
 
-  <div class="tarjetas">
+  <div class="about-grid">
+    <div>
+      <h3>Tu aliado en el mundo digital.</h3>
 
-    <div class="tarjeta">
-      <h3>Soluciones digitales</h3>
-      <p>Herramientas y soluciones para tu presencia digital.</p>
+      <p>
+        Nexora Digital es una marca enfocada en ofrecer
+        soluciones tecnológicas y digitales para empresas,
+        emprendedores y proyectos que buscan crecer.
+      </p>
+
+      <p>
+        Creemos que cada negocio tiene una oportunidad
+        de destacar. Por eso apostamos por la creatividad,
+        el diseño, la innovación y las herramientas digitales.
+      </p>
+
+      <p>
+        Nuestro objetivo es ayudarte a construir una presencia
+        digital profesional y acercarte a nuevas oportunidades
+        de crecimiento.
+      </p>
+
+      <a href="#contacto" class="text-link">
+        Conoce nuestras soluciones →
+      </a>
     </div>
 
-    <div class="tarjeta">
-      <h3>Atención personalizada</h3>
-      <p>Atención directa para conocer tus necesidades.</p>
+    <div class="about-box">
+      <div class="about-symbol">✦</div>
+      <h3>Innovación sin límites</h3>
+      <p>
+        Ideas creativas, tecnología y visión estratégica
+        para construir mejores experiencias digitales.
+      </p>
     </div>
+  </div>
+</section>
 
-    <div class="tarjeta">
-      <h3>Asesoría</h3>
-      <p>Te ayudamos a encontrar soluciones para tus proyectos.</p>
-    </div>
+<section class="services section" id="servicios">
+  <div class="section-heading">
+    <span class="tag">LO QUE HACEMOS</span>
+    <h2>Nuestras soluciones digitales</h2>
+    <p>
+      Herramientas y servicios pensados para impulsar
+      tu presencia y operación digital.
+    </p>
+  </div>
+
+  <div class="services-grid">
+
+    <article class="service-card">
+      <div class="service-icon">🌐</div>
+      <h3>Diseño y desarrollo web</h3>
+      <p>
+        Sitios web modernos, profesionales y adaptables
+        a celulares, tabletas y computadoras.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Presencia digital</h3>
+      <p>
+        Soluciones para mostrar tu marca, comunicar
+        tus servicios y conectar con tus clientes.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">⚙️</div>
+      <h3>Automatización</h3>
+      <p>
+        Optimización de tareas y procesos mediante
+        herramientas tecnológicas.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">📈</div>
+      <h3>Marketing digital</h3>
+      <p>
+        Estrategias de comunicación y contenido
+        para fortalecer la imagen de tu negocio.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">💡</div>
+      <h3>Consultoría tecnológica</h3>
+      <p>
+        Orientación para identificar herramientas
+        digitales que se adapten a tus necesidades.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">🚀</div>
+      <h3>Proyectos personalizados</h3>
+      <p>
+        Propuestas digitales diseñadas de acuerdo
+        con los objetivos de cada proyecto.
+      </p>
+      <a href="#contacto">Solicitar información →</a>
+    </article>
 
   </div>
 </section>
 
-<section class="contacto">
-  <h2>Contáctanos</h2>
+<section class="benefits section" id="beneficios">
+  <div class="section-heading">
+    <span class="tag">¿POR QUÉ NEXORA?</span>
+    <h2>Una visión diferente para tu negocio</h2>
+  </div>
 
-  <p><strong>Nexora Digital</strong></p>
+  <div class="benefits-grid">
+    <div class="benefit">
+      <span>01</span>
+      <h3>Atención personalizada</h3>
+      <p>Escuchamos tus necesidades para encontrar soluciones adecuadas.</p>
+    </div>
 
+    <div class="benefit">
+      <span>02</span>
+      <h3>Diseño moderno</h3>
+      <p>Experiencias digitales visualmente atractivas y funcionales.</p>
+    </div>
+
+    <div class="benefit">
+      <span>03</span>
+      <h3>Enfoque innovador</h3>
+      <p>Buscamos nuevas formas de aprovechar la tecnología.</p>
+    </div>
+
+    <div class="benefit">
+      <span>04</span>
+      <h3>Soluciones a medida</h3>
+      <p>Propuestas adaptadas a las características de cada proyecto.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <span class="tag">HAGAMOS ALGO GRANDE</span>
+  <h2>Tu próximo proyecto merece una presencia digital increíble.</h2>
   <p>
-    Teléfono:
-    <a href="tel:+526145124186" style="color:#38bdf8">
-      614 512 4186
-    </a>
+    Cuéntanos tu idea y exploremos juntos las posibilidades.
   </p>
-
-  <p>
-    Correo:
-    <a href="mailto:m.santinoalvarado@gmail.com"
-       style="color:#38bdf8">
-      m.santinoalvarado@gmail.com
-    </a>
-  </p>
-
-  <a class="boton principal"
-     href="https://wa.me/526145124186"
-     target="_blank">
-     Escríbenos ahora
+  <a href="https://wa.me/526145124186"
+     class="btn primary"
+     target="_blank"
+     rel="noopener">
+    Comenzar conversación →
   </a>
 </section>
 
+<section class="faq section">
+  <div class="section-heading">
+    <span class="tag">PREGUNTAS FRECUENTES</span>
+    <h2>Resolvemos tus dudas</h2>
+  </div>
+
+  <details>
+    <summary>¿Qué servicios ofrece Nexora Digital?</summary>
+    <p>
+      Ofrecemos soluciones relacionadas con diseño web,
+      presencia digital, automatización, marketing y
+      consultoría tecnológica.
+    </p>
+  </details>
+
+  <details>
+    <summary>¿Puedo solicitar un proyecto personalizado?</summary>
+    <p>
+      Sí. Puedes contactarnos para explicarnos tu idea
+      y revisar las posibilidades de desarrollo.
+    </p>
+  </details>
+
+  <details>
+    <summary>¿Cómo puedo solicitar una cotización?</summary>
+    <p>
+      Puedes escribirnos directamente por WhatsApp
+      o enviarnos un correo electrónico.
+    </p>
+  </details>
+
+  <details>
+    <summary>¿Cómo puedo comunicarme con ustedes?</summary>
+    <p>
+      Puedes utilizar nuestro teléfono, WhatsApp
+      o correo electrónico.
+    </p>
+  </details>
+</section>
+
+<section class="contact section" id="contacto">
+  <div class="section-heading">
+    <span class="tag">ESTAMOS PARA AYUDARTE</span>
+    <h2>Hablemos de tu próximo proyecto</h2>
+    <p>
+      Estamos listos para conocer tus ideas y explorar
+      soluciones para tu negocio.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <a href="tel:+526145124186" class="contact-card">
+      <span>☎</span>
+      <h3>Llámanos</h3>
+      <p>614 512 4186</p>
+    </a>
+
+    <a href="https://wa.me/526145124186"
+       target="_blank"
+       rel="noopener"
+       class="contact-card">
+      <span>✆</span>
+      <h3>WhatsApp</h3>
+      <p>Envíanos un mensaje</p>
+    </a>
+
+    <a href="mailto:m.santinoalvarado@gmail.com"
+       class="contact-card">
+      <span>✉</span>
+      <h3>Correo electrónico</h3>
+      <p>m.santinoalvarado@gmail.com</p>
+    </a>
+
+  </div>
+</section>
+
+</main>
+
 <footer>
-  © 2026 Nexora Digital. Todos los derechos reservados.
+  <a href="#inicio" class="logo">NEXORA<span>DIGITAL</span></a>
+  <p>Transformando ideas en oportunidades digitales.</p>
+  <p>© <span id="anio"></span> Nexora Digital. Todos los derechos reservados.</p>
 </footer>
 
+<a class="floating-whatsapp"
+   href="https://wa.me/526145124186"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contactar por WhatsApp">
+  WA
+</a>
+
+<script src="script.js"></script>
 </body>
 </html>
